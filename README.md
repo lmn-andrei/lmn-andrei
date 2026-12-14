@@ -14,7 +14,7 @@ ground up.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [ELX](https://app-elx.ro) | A marketplace for high-school students in Romania (14 to 18): sell, buy, swap, offer tutoring. You choose who sees your listing: your school, your city or the whole country. Handover ends with a 4-digit code. Mobile app coming to Google Play and the App Store. | Landing page live, app in progress |
-| [clickai.ro](https://github.com/lmn-andrei/clickai-site) | AI news in Romanian, collected and published automatically. Live at [clickai.ro](https://clickai.ro). | React, TypeScript, TanStack Start, Tailwind CSS |
+| [clickai.ro](https://github.com/lmn-andrei/clickai-site) | AI news in Romanian, written by language models from public sources and published with the sources visible. Live at [clickai.ro](https://clickai.ro). | React, TypeScript, TanStack Start, Tailwind CSS |
 | [guess-the-number](https://github.com/lmn-andrei/guess-the-number) | A terminal number-guessing game. My first Python program. | Python |
 
 ## Tools I use
