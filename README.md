@@ -3,13 +3,16 @@
 High-school student from Romania. I build things for the web and I'm learning
 to program properly, one concept at a time.
 
-Right now I run **[clickai.ro](https://clickai.ro)**, an AI news site in
-Romanian, and I'm learning **Python** and **C++** from the ground up.
+Right now I'm building **[ELX](https://app-elx.ro)**, a marketplace made by
+high-school students for high-school students, I run **[clickai.ro](https://clickai.ro)**,
+an AI news site in Romanian, and I'm learning **Python** and **C++** from the
+ground up.
 
 ## Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [ELX](https://app-elx.ro) | A marketplace for high-school students (14 to 18): sell, buy, swap, offer tutoring. You choose who sees your listing: your school, your city or the whole country. Handover ends with a 4-digit code. Mobile app coming to Google Play and the App Store. | Landing page live, app in progress |
 | [clickai.ro](https://github.com/lmn-andrei/clickai-site) | AI news in Romanian, collected and published automatically. Live at [clickai.ro](https://clickai.ro). | React, TypeScript, TanStack Start, Tailwind CSS |
 | [guess-the-number](https://github.com/lmn-andrei/guess-the-number) | A terminal number-guessing game. My first Python program. | Python |
 
