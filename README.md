@@ -1,7 +1,8 @@
 # Hi, I'm Andrei
 
-High-school student from Romania. I build things for the web and I'm learning
-to program properly, one concept at a time.
+High-school student from Romania, on the intensive maths and computer science
+track. I build things for the web and I'm learning to program properly, one
+concept at a time.
 
 Right now I'm building **[ELX](https://app-elx.ro)**, a marketplace made by
 high-school students for high-school students in Romania, I run **[clickai.ro](https://clickai.ro)**,
@@ -30,8 +31,8 @@ ground up.
 
 - **Python**: loops, functions, dictionaries, working with files. Heading towards
   a file organiser as a first real tool.
-- **C++**: the school curriculum (arrays, functions, algorithms), with tests
-  for every exercise.
+- **C++**: the intensive computer science curriculum at school (arrays,
+  functions, algorithms), with tests for every exercise.
 
 I keep every project small enough to finish, and I write a README for each
 one that explains what I learned from it.
